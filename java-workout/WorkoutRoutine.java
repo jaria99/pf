@@ -10,7 +10,7 @@ public class WorkoutRoutine {
         this.routineId = routineId;
         this.routineName = routineName;
         this.targetFocus = targetFocus;
-        this.exercises = new Exercise[15]; // Initial capacity for exercises
+        this.exercises = new Exercise[15]; 
         this.exerciseCount = 0;
     }
     public boolean addExercise(Exercise e) {
